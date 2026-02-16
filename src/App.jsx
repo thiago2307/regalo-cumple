@@ -23,7 +23,7 @@ function FloatingHearts() {
         delay: Math.random() * 5,
       }}
     >
-      💖
+      🎉
     </motion.span>
   ))
 }
@@ -195,7 +195,7 @@ export default function App() {
           <div className="card">
             <Cake />
             <h1>🎂 Feliz Cumpleaños ✨</h1>
-            <p>Sos una persona increíble 💖</p>
+            <p>✨ Para la pinche wera Nicole que hoy es tu día especial y que pases un día increíble ✨</p>
           </div>
         )}
       </AnimatePresence>
